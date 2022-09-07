@@ -4,6 +4,23 @@ Template project based on Clean Architecture for Python on  [Cookiecutter](https
 
 - If you have problems with this template, please open issues don't send emails to the maintainers.
 
+## Usage
+
+Install [Cookiecutter](https://cookiecutter.readthedocs.io/en/stable/installation.html)
+
+```bash
+python3 -m pip install --user cookiecutter
+```
+
+Use the template
+
+```bash
+python3 -m cookiecutter https://github.com/edygg/python_clean_architecture
+
+project_name [clean_architecture_project]:
+project_description [Your project description goes here.]:
+```
+
 ## Features
 - Works with Python 3.9 (easy to change interpreter and linux distro in main `Dockerfile`)
 - Optimized dev and prod envs and settings.
